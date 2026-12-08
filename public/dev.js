@@ -1,0 +1,1 @@
+fetch("/api/dev").then(r=>r.json()).then(d=>{if(!d.on)return;const a=document.getElementById("dev");a.href=d.url;a.querySelector("img").src=d.avatar;a.querySelector("b").textContent=d.name;a.hidden=false;if(d.email){const m=document.getElementById("ml");m.href="mailto:"+d.email;m.hidden=false}}).catch(()=>{});
